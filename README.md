@@ -129,7 +129,7 @@ CLI and local web GUI converting **Fortinet, Cisco ASA, Check Point, Juniper SRX
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShuraimBhat&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShuraimBhat&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 ---
