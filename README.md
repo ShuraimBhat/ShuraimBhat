@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Shuraim Shakeel Bhat" />
-</p>
-
 <h1 align="center">Shuraim Shakeel Bhat</h1>
 <h3 align="center">Network security, from architecture to the packet.</h3>
 
@@ -14,8 +10,6 @@
 <table>
 <tr>
 <td width="30%" valign="top">
-
-<img src="assets/profile.jpg" width="100%" alt="Shuraim Shakeel Bhat" />
 
 ### Shuraim Shakeel Bhat
 
