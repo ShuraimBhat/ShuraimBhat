@@ -19,7 +19,7 @@ I work on enterprise network deployments and firewall testing at WiJungle. Most 
 | Area | Focus |
 | --- | --- |
 | Firewalls | WiJungle UTM/NGFW deployment, policy administration, firmware validation |
-| VPN | SSL VPN (OpenVPN) and IPSec site-to-site tunnels, tunnel verification |
+| VPN | IPsec architecture — PPPoE hub-and-spoke, mesh, and point-to-point topologies; overlay/underlay routing for tunnel failover; SSL VPN (OpenVPN) |
 | High availability | keepalived / VRRP active-passive pairs and failover testing |
 | Multi-vendor networks | Cisco Catalyst, MikroTik RouterOS, HP/Aruba switching and routing |
 | Packet analysis | Wireshark, tshark, Scapy — tracing dropped connections across the stack |
@@ -44,6 +44,9 @@ Network security assessments, traffic analysis, and vulnerability identification
 </details>
 
 ### Selected work
+
+**IPsec system design & architecture**
+Designed the IPsec architecture for PPPoE hub-and-spoke, mesh, and point-to-point topologies, including the overlay and underlay routing that lets tunnels fail over without dropping the network behind them.
 
 **Firewall configuration migration tool**
 A CLI and local web GUI that converts Fortinet, Cisco ASA, Check Point, Juniper SRX, and PAN-OS configurations into WiJungle archives and normalized formats. Written in Rust. *(Private repository)*
@@ -71,6 +74,6 @@ Notes and case studies from the lab and from deployments. Source: [`myportfolio`
 
 <div align="center">
 
-Currently focused on firewall deployments, VPN verification, and high-availability testing.
+Currently focused on IPsec architecture, firewall deployments, and high-availability testing.
 
 </div>
