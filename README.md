@@ -4,7 +4,7 @@
 
 **Network Security Engineer at WiJungle**
 
-Enterprise network deployments · Next-generation firewalls · VPN & high availability
+NGFW & Central Manager · VPN architecture · Linux dataplane
 
 [Portfolio](https://shuraimbhat.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shuraim-shakeel-bhat-765076237)
 
@@ -12,68 +12,62 @@ Enterprise network deployments · Next-generation firewalls · VPN & high availa
 
 ---
 
-I work on enterprise network deployments and firewall testing at WiJungle. Most of my time goes into configuring UTM/NGFW appliances, getting multi-vendor devices to work together on site, and tracing problems at the packet level when something does not behave the way it should.
+I work on Next-Generation Firewall (NGFW) and Central Manager infrastructure at WiJungle, focusing on network security architecture, VPNs, routing, and Linux kernel packet processing.
+
+Most of my day-to-day work sits between the control plane and the dataplane — designing and validating active-passive HA failover, IPsec and SSL VPN topologies, NAT and routing policies, and multi-WAN setups. Rather than trusting GUI status, I trace packets through Linux Netfilter (nftables), conntrack state tables, and XFRM, with live captures in Wireshark and tshark.
 
 ### What I work on
 
 | Area | Focus |
 | --- | --- |
-| Firewalls | WiJungle UTM/NGFW deployment, policy administration, firmware validation |
-| VPN | IPsec architecture — PPPoE hub-and-spoke, mesh, and point-to-point topologies; overlay/underlay routing for tunnel failover; SSL VPN (OpenVPN) |
-| High availability | keepalived / VRRP active-passive pairs and failover testing |
-| Multi-vendor networks | Cisco Catalyst, MikroTik RouterOS, HP/Aruba switching and routing |
-| Packet analysis | Wireshark, tshark, Scapy — tracing dropped connections across the stack |
-| Automation | Python test suites for regression and cross-plane verification |
+| Firewall & dataplane | NGFW, Linux nftables / Netfilter, conntrack, Flowtables, PBR, NAT |
+| High availability | Active-passive failover — VRRP, GARP, LACP |
+| VPN | IPsec (IKEv2, Linux XFRM, route- and policy-based), SSL VPN |
+| IPsec architecture | PPPoE hub-and-spoke, mesh, and point-to-point topologies; overlay/underlay routing for tunnel failover |
+| Routing | OSPF, BGP, multi-WAN, NAT/routing policies |
+| Diagnostics & automation | Wireshark, tshark, tcpdump, iproute2, Python, REST APIs |
 
-### Experience
-
-**Network Security Engineer** — WiJungle · Sep 2026 – Present
-On-site enterprise deployments, multi-vendor interoperability, and appliance firmware validation.
-
-<details>
-<summary>Earlier roles</summary>
-
-<br>
-
-**Network Security Engineer Intern** — WiJungle · Jul 2026 – Aug 2026
-Configured UTM firewall hardware, validated site-to-site VPN tunnels, and tested high-availability failover pairs.
-
-**Cybersecurity & Ethical Hacking Intern** — SuprMentr Technologies · Jan 2026 – Apr 2026
-Network security assessments, traffic analysis, and vulnerability identification.
-
-</details>
-
-### Selected work
+### Recent work
 
 **IPsec system design & architecture**
-Designed the IPsec architecture for PPPoE hub-and-spoke, mesh, and point-to-point topologies, including the overlay and underlay routing that lets tunnels fail over without dropping the network behind them.
+Designed the IPsec architecture for PPPoE hub-and-spoke, mesh, and point-to-point topologies, including the overlay and underlay routing that handles tunnel failover. Also built overlapping-subnet IPsec setups and automated dynamic PPPoE-to-WAN zone mapping in nftables.
+
+**NGFW HA failover**
+Cut active-passive failover convergence from ~30 seconds to 1–3 seconds by fixing asymmetric state bottlenecks and adding deterministic floating-IP GARP announcements.
+
+**SSL VPN validation at scale**
+Built automated end-to-end SSL VPN and dual-firewall L7 validation suites running 45,000+ concurrent sessions.
 
 **Firewall configuration migration tool**
 A CLI and local web GUI that converts Fortinet, Cisco ASA, Check Point, Juniper SRX, and PAN-OS configurations into WiJungle archives and normalized formats. Written in Rust. *(Private repository)*
 
-**NGFW & SSL VPN verification**
-Automated test suites that check for unencrypted traffic leaking outside the tunnel — 500+ runs in the lab with zero leaks observed, and sub-second VRRP failover in keepalived clusters.
+<details>
+<summary>More from the dataplane</summary>
 
-**Portfolio** — [shuraimbhat.com](https://shuraimbhat.com)
-Notes and case studies from the lab and from deployments. Source: [`myportfolio`](https://github.com/ShuraimBhat/myportfolio)
+<br>
 
-### Tools
+- Fixed stateful UDP conntrack policy edge cases
+- Packet tracing through nftables, conntrack, and XFRM instead of relying on GUI status
+- NAT/routing policy and multi-WAN validation across control plane and dataplane
 
-`WiJungle UTM/NGFW` · `Cisco Catalyst` · `MikroTik RouterOS` · `OpenVPN` · `IPSec` · `keepalived / VRRP` · `OSPF` · `802.1Q VLANs` · `nftables / iptables` · `Wireshark / tshark`
+</details>
 
-`Python` · `Scapy` · `Bash` · `Linux (Debian)` · `Paramiko` · `Playwright` · `Git` · `Rust`
+### Core stack
 
-### Education & certifications
+**Firewall & dataplane** — NGFW · Linux nftables / Netfilter · conntrack · Flowtables · PBR · NAT · HA (VRRP, GARP, LACP)
 
-- B.E. in Computer Science and Engineering — Ghousia College of Engineering (VTU), 2026
-- CCNA — training completed
-- Network Security — Coursera / Cisco
-- SOC Analyst — Coursera / Cisco
+**VPN & routing** — IPsec (IKEv2, Linux XFRM, route- & policy-based VPNs) · SSL VPN · OSPF · BGP · Multi-WAN
+
+**Diagnostics & automation** — Wireshark · tshark · tcpdump · iproute2 · Python · REST APIs · Git/GitLab
+
+### Education
+
+B.E. in Computer Science & Engineering — Visvesvaraya Technological University (2026)
 
 ---
 
 <div align="center">
 
-Currently focused on IPsec architecture, firewall deployments, and high-availability testing.
+Currently working on IPsec architecture, NGFW high availability, and Linux dataplane behaviour.
 
 </div>
